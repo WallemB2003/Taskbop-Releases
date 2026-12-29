@@ -1,5 +1,91 @@
-# Taskbop-Releases
-A pixel pet that lives on your taskbar and dances to your music! Works with Spotify, or on Windows with songs playing in your browser and other music apps. Take care of it! Dress it up! Watch it grow! Play 19 minigames while you listen!
-<img width="1600" height="1000" alt="Taskbop showcase" src="showcase.png" />
-<img width="1600" height="1000" alt="Taskbop on your screen: a pet on the taskbar, the care toy and the main features" src="on-your-screen.png" />
-<img width="1389" height="868" alt="preview2" src="https://github.com/user-attachments/assets/2393206a-1e33-4f3e-866a-ba604db3d3c9" />
+<p align="center">
+  <img src="images/banner.gif" alt="Taskbop: twelve pixel pets in costume on a dance floor" width="100%" />
+</p>
+
+<h3 align="center">A pixel pet that lives on your taskbar and dances to your music!</h3>
+
+<p align="center">Take care of it! Dress it up! Watch it grow! Play 19 minigames while you listen!</p>
+
+<h2 align="center"><a href="https://github.com/WallemB2003/Taskbop-Releases/releases/latest">⬇️ Download Taskbop for Windows</a></h2>
+
+<p align="center">Get the file ending in <b>.exe</b> and run it. After that, Taskbop updates itself.</p>
+
+## 🎵 It knows how to dance to that
+
+K-pop, metal, lo-fi, techno, bossa nova, whatever you're into. Your pet works out what kind of song it is and picks the right moves from **19 dance styles**, each with its own vibe.
+
+New song? It has to think about it first.
+
+<img src="images/thinking.gif" alt="Four pets wonder about a song in four different ways, have an idea, and start to dance" width="100%" />
+
+## 🍿 Movie night
+
+Put on a YouTuber, a podcast or a film, and your pet comes over to watch with you. It pulls a bean bag out of the abyss in one of four ways, sits down and slowly works through a bucket of popcorn.
+
+<img src="images/movie-night.gif" alt="Pets fetch a bean bag from another dimension and watch a video with popcorn" width="100%" />
+
+## 🥚 Twelve friends to raise
+
+Every pet starts as an egg and grows up on music: baby, kid, moody teen, grown-up, and then off to college. Each has its own signature dance, minigame and strange little habits.
+
+<img src="images/all-the-pets.png" alt="All twelve pets at every age, from egg to college" width="100%" />
+
+## 👗 Dress it up
+
+Earn coins in the minigames and spend them in the shop. There are over 130 things to wear, including **36 costumes made for one pet each**.
+
+<details>
+<summary><b>See all 36 costumes</b></summary>
+<br />
+<img src="images/costumes.png" alt="Three costumes for each of the twelve pets" width="100%" />
+</details>
+
+## 🎮 19 minigames
+
+Seven for everyone, plus one that belongs to each pet. Dodge app icons, serve sushi, bop dust bunnies, hop up the clouds.
+
+<img src="images/minigames.gif" alt="Four of the minigames: Taskbar Dash, Sushi Rush, Dust Bunny Bop and Cloud Hop" width="100%" />
+
+## 💗 And yes, you can pet it
+
+Click and hold.
+
+<img src="images/petting.gif" alt="Pets melting while a hand strokes them" width="100%" />
+
+## 🚀 Getting started
+
+1. **[Download it](https://github.com/WallemB2003/Taskbop-Releases/releases/latest)** and run the installer. You need Windows 10 or 11.
+2. Click your egg and choose where your music comes from:
+   - **Use this PC:** dances to songs in your browser and music apps, such as YouTube. Nothing to set up.
+   - **Connect Spotify:** needs Spotify Premium and about three minutes.
+3. Play a song and watch it hatch!
+
+Windows may warn you about an unknown publisher, because Taskbop isn't signed. If you're happy to go on, choose **More info**, then **Run anyway**.
+
+<details>
+<summary><b>How to connect Spotify, step by step</b></summary>
+<br />
+<img src="images/connect-spotify.png" alt="Five steps to connect Spotify: make an app, fill it in, save, copy the Client ID, paste it into Taskbop" width="100%" />
+</details>
+
+<details>
+<summary><b>What does it look at on my PC?</b></summary>
+<br />
+
+- To dance and to watch videos with you, it reads what's playing: the title, artist and cover.
+- To find a song's genre, it sends the title and artist to free music databases. You can turn that off in Setup.
+- Live beat sync is optional. It listens to your PC's sound to find the beat, and nothing is recorded or sent.
+
+</details>
+
+<details>
+<summary><b>More pictures</b></summary>
+<br />
+<img src="showcase.png" alt="Taskbop showcase" width="100%" />
+<img src="on-your-screen.png" alt="Taskbop on your screen: a pet on the taskbar, the care toy and the main features" width="100%" />
+<img alt="preview2" src="https://github.com/user-attachments/assets/2393206a-1e33-4f3e-866a-ba604db3d3c9" width="100%" />
+</details>
+
+---
+
+<p align="center">© 2026 Blake Walleman. All rights reserved. Free to download and run for personal use. See the <a href="LICENSE.txt">license</a>.</p>
