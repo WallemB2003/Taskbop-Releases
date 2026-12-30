@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="images/banner.gif" alt="Taskbop: twelve pixel pets in costume on a dance floor" width="100%" />
+  <img src="images/banner.gif" alt="Taskbop: fourteen pixel pets in costume on a dance floor" width="100%" />
 </p>
 
 <h3 align="center">A pixel pet that lives on your taskbar and dances to your music!</h3>
 
-<p align="center">Take care of it! Dress it up! Watch it grow! Play 19 minigames while you listen!</p>
+<p align="center">Take care of it! Dress it up! Watch it grow! Play 24 minigames while you listen!</p>
 
 <h2 align="center"><a href="https://github.com/WallemB2003/Taskbop-Releases/releases/latest">⬇️ Download Taskbop for Windows</a></h2>
 
@@ -24,27 +24,37 @@ Put on a YouTuber, a podcast or a film, and your pet comes over to watch with yo
 
 <img src="images/movie-night.gif" alt="Pets fetch a bean bag from another dimension and watch a video with popcorn" width="100%" />
 
-## 🥚 Twelve friends to raise
+## 🥚 Fourteen friends to raise
 
-Every pet starts as an egg and grows up on music: baby, kid, moody teen, grown-up, and then off to college. Each has its own signature dance, minigame and strange little habits.
+Every pet starts as an egg and grows up on music: baby, kid, moody teen, grown-up, and then off to college. Each has its own signature dance, minigame and strange little habits. The newest are **Button** the teddy bear and **Squish** the gummy bear.
 
-<img src="images/all-the-pets.png" alt="All twelve pets at every age, from egg to college" width="100%" />
+<img src="images/all-the-pets.png" alt="All fourteen pets at every age, from egg to college" width="100%" />
+
+## 🚪 Old friends come to visit
+
+College isn't goodbye. Invite one of your grown-ups back for 20 minutes, and they turn up at the door in their best outfit to dance, wander about and play with the pet you're raising now.
+
+<img src="images/visit.gif" alt="A grown-up friend steps out of a magic door, hugs the pet at home and shares a slice of cake" width="100%" />
 
 ## 👗 Dress it up
 
-Earn coins in the minigames and spend them in the shop. There are over 130 things to wear, including **36 costumes made for one pet each**.
+Earn coins in the minigames and spend them in the shop. There are over 120 things to wear, many with lace, bows and ruffles, including **42 costumes made for one pet each**.
 
 <details>
-<summary><b>See all 36 costumes</b></summary>
+<summary><b>See all 42 costumes</b></summary>
 <br />
-<img src="images/costumes.png" alt="Three costumes for each of the twelve pets" width="100%" />
+<img src="images/costumes.png" alt="Three costumes for each of the fourteen pets" width="100%" />
 </details>
 
-## 🎮 19 minigames
+## 🎮 24 minigames
 
-Seven for everyone, plus one that belongs to each pet. Dodge app icons, serve sushi, bop dust bunnies, hop up the clouds.
+Ten for everyone, plus one that belongs to each pet. Dodge app icons, serve sushi, bop dust bunnies, hop up the clouds.
 
 <img src="images/minigames.gif" alt="Four of the minigames: Taskbar Dash, Sushi Rush, Dust Bunny Bop and Cloud Hop" width="100%" />
+
+Or get some fresh air: hit home runs, sink baskets and take penalties in front of a very small crowd.
+
+<img src="images/sports.gif" alt="Three sports minigames: baseball in Homer Hop, basketball in Super Swish and soccer in Penalty Party" width="100%" />
 
 ## 💗 And yes, you can pet it
 
