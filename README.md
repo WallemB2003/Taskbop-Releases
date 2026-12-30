@@ -36,15 +36,39 @@ College isn't goodbye. Invite one of your grown-ups back for 20 minutes, and the
 
 <img src="images/visit.gif" alt="A grown-up friend steps out of a magic door, hugs the pet at home and shares a slice of cake" width="100%" />
 
+They write, too. Every few days a **postcard from college** flies in, sometimes with a sticker inside.
+
+## 📸 Photo booth
+
+Strike a pose, pick a place, add a frame and far too many stickers. Bring a visiting friend! Then save your photo or copy it straight into a chat. Postcards unlock new places to pose in.
+
+<img src="images/photos.png" alt="Four polaroids of pets posing together under cherry blossoms, on a concert stage, at a hot spring and in a candy park" width="100%" />
+
 ## 👗 Dress it up
 
-Earn coins in the minigames and spend them in the shop. There are over 120 things to wear, many with lace, bows and ruffles, including **42 costumes made for one pet each**.
+Earn coins in the minigames and spend them in the shop. There are over 170 things to wear, many with lace, bows and ruffles, including **42 costumes made for one pet each**.
 
 <details>
 <summary><b>See all 42 costumes</b></summary>
 <br />
 <img src="images/costumes.png" alt="Three costumes for each of the fourteen pets" width="100%" />
 </details>
+
+Not your color? The **dye studio** turns any outfit into one of 12 others.
+
+<img src="images/dyes.png" alt="The same idol dress in twelve different colors" width="100%" />
+
+## 🎉 Something to celebrate
+
+Fireworks at New Year's, a hatching egg at Easter, and cake on your birthday. Holiday clothes come to the shop for a little while and stay yours forever. Now and then there's a flurry of snow, petals, fireflies or leaves.
+
+<img src="images/celebrations.gif" alt="Pets celebrating New Year's, a birthday, Valentine's and Easter, reading a postcard, and studying at a tiny desk" width="100%" />
+
+## 📚 Study buddy and music diary
+
+Set a timer, and your pet puts on its glasses and works next to you. When time's up, there's a tiny party.
+
+And every Sunday it writes a page about your week in music: your top songs, your favorite artists, and what it really thinks of them.
 
 ## 🎮 24 minigames
 
@@ -83,6 +107,7 @@ Windows may warn you about an unknown publisher, because Taskbop isn't signed. I
 <br />
 
 - To dance and to watch videos with you, it reads what's playing: the title, artist and cover.
+- For the music diary, it saves the songs you play in a file on your PC. The diary is never sent anywhere.
 - To find a song's genre, it sends the title and artist to free music databases. You can turn that off in Setup.
 - Live beat sync is optional. It listens to your PC's sound to find the beat, and nothing is recorded or sent.
 
