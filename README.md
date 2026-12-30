@@ -80,6 +80,12 @@ Or get some fresh air: hit home runs, sink baskets and take penalties in front o
 
 <img src="images/sports.gif" alt="Three sports minigames: baseball in Homer Hop, basketball in Super Swish and soccer in Penalty Party" width="100%" />
 
+## 🛁 Bath time
+
+Every pet has a bathtub of its own. Lottie soaks in a giant clam shell, Yuzu has a hot spring barrel, and Squish gets into an ice cream sundae. In they hop, scrub, rinse, and shake dry.
+
+<img src="images/bath-time.gif" alt="All fourteen pets taking a bath, each in its own tub, such as a teacup, a flower pot and a bubbling cauldron" width="100%" />
+
 ## 💗 And yes, you can pet it
 
 Click and hold.
