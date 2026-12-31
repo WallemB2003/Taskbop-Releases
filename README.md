@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.gif" alt="Taskbop: fourteen pixel pets in costume on a dance floor" width="100%" />
+  <img src="images/banner.gif" alt="Taskbop: eighteen pixel pets in costume on a dance floor" width="100%" />
 </p>
 
 <h3 align="center">A pixel pet that lives on your taskbar and dances to your music!</h3>
@@ -24,11 +24,19 @@ Put on a YouTuber, a podcast or a film, and your pet comes over to watch with yo
 
 <img src="images/movie-night.gif" alt="Pets fetch a bean bag from another dimension and watch a video with popcorn" width="100%" />
 
-## 🥚 Fourteen friends to raise
+Got company? Then out comes one big couch, one big popcorn, and a lot of snuggling.
 
-Every pet starts as an egg and grows up on music: baby, kid, moody teen, grown-up, and then off to college. Each has its own signature dance, minigame and strange little habits. The newest are **Button** the teddy bear and **Squish** the gummy bear.
+<img src="images/movie-night-for-two.gif" alt="A pet and a visiting friend snuggle on a big couch and share a popcorn" width="100%" />
 
-<img src="images/all-the-pets.png" alt="All fourteen pets at every age, from egg to college" width="100%" />
+## 🥚 Eighteen friends to raise
+
+Every pet starts as an egg and grows up on music: baby, kid, moody teen, grown-up, and then off to college. Each has its own signature dance, costumes and strange little habits.
+
+The newest are **Whimsy** the unicorn, **Sprinkles** the pig, **Purl** the sheep and **Ember** the fox.
+
+<img src="images/new-friends.gif" alt="A unicorn rides a carousel pole, a pig hula-hoops with a donut, a sheep unravels into a ball of yarn and a fox toasts a marshmallow on its tail" width="100%" />
+
+<img src="images/all-the-pets.png" alt="All eighteen pets at every age, from egg to college" width="100%" />
 
 ## 🚪 Old friends come to visit
 
@@ -36,7 +44,25 @@ College isn't goodbye. Invite one of your grown-ups back for 20 minutes, and the
 
 <img src="images/visit.gif" alt="A grown-up friend steps out of a magic door, hugs the pet at home and shares a slice of cake" width="100%" />
 
+Click your visitor to dress them up, read their old postcards and see which classes they're taking.
+
+<img src="images/visitor-window.png" alt="The visitor window: time left, outfits, dyes, postcards and college classes" width="100%" />
+
+And if there's a little one at home, they'll sing it to sleep.
+
+<img src="images/lullaby.gif" alt="A visiting friend sings a lullaby to a baby pet until it falls asleep" width="100%" />
+
 They write, too. Every few days a **postcard from college** flies in, sometimes with a sticker inside.
+
+## 🎂 Throw a party
+
+Once five different friends are at college, invite them all over at once! There's cake, musical chairs, a piñata, a conga line, limbo, pass the parcel and a group photo.
+
+<img src="images/party.gif" alt="Six pets arrive for a party, eat cake, dance, play musical chairs, hit a piñata and dance the limbo" width="100%" />
+
+Put on a video in the middle of it, and they build a pillow fort big enough for everybody.
+
+<img src="images/pillow-fort.gif" alt="Six pets walk to the corner, build a pillow fort with fairy lights and pass popcorn around" width="100%" />
 
 ## 📸 Photo booth
 
@@ -46,12 +72,12 @@ Strike a pose, pick a place, add a frame and far too many stickers. Bring a visi
 
 ## 👗 Dress it up
 
-Earn coins in the minigames and spend them in the shop. There are over 170 things to wear, many with lace, bows and ruffles, including **42 costumes made for one pet each**.
+Earn coins in the minigames and spend them in the shop. There are over 180 things to wear, many with lace, bows and ruffles, including **54 costumes made for one pet each**.
 
 <details>
-<summary><b>See all 42 costumes</b></summary>
+<summary><b>See all 54 costumes</b></summary>
 <br />
-<img src="images/costumes.png" alt="Three costumes for each of the fourteen pets" width="100%" />
+<img src="images/costumes.png" alt="Three costumes for each of the eighteen pets" width="100%" />
 </details>
 
 Not your color? The **dye studio** turns any outfit into one of 12 others.
@@ -72,7 +98,7 @@ And every Sunday it writes a page about your week in music: your top songs, your
 
 ## 🎮 24 minigames
 
-Ten for everyone, plus one that belongs to each pet. Dodge app icons, serve sushi, bop dust bunnies, hop up the clouds.
+Ten for everyone, plus 14 that each belong to one pet. Dodge app icons, serve sushi, bop dust bunnies, hop up the clouds.
 
 <img src="images/minigames.gif" alt="Four of the minigames: Taskbar Dash, Sushi Rush, Dust Bunny Bop and Cloud Hop" width="100%" />
 
@@ -82,9 +108,9 @@ Or get some fresh air: hit home runs, sink baskets and take penalties in front o
 
 ## 🛁 Bath time
 
-Every pet has a bathtub of its own. Lottie soaks in a giant clam shell, Yuzu has a hot spring barrel, and Squish gets into an ice cream sundae. In they hop, scrub, rinse, and shake dry.
+Every pet has a bathtub of its own. Lottie soaks in a giant clam shell, Yuzu has a hot spring barrel, Squish gets into an ice cream sundae, and Whimsy sails off in a swan boat. In they hop, scrub, rinse, and shake dry.
 
-<img src="images/bath-time.gif" alt="All fourteen pets taking a bath, each in its own tub, such as a teacup, a flower pot and a bubbling cauldron" width="100%" />
+<img src="images/bath-time.gif" alt="All eighteen pets taking a bath, each in its own tub, such as a teacup, a flower pot and a bubbling cauldron" width="100%" />
 
 ## 💗 And yes, you can pet it
 
