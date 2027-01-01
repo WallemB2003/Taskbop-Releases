@@ -4,7 +4,7 @@
 
 <h3 align="center">A pixel pet that lives on your taskbar and dances to your music!</h3>
 
-<p align="center">Take care of it! Dress it up! Watch it grow! Play 24 minigames while you listen!</p>
+<p align="center">Take care of it! Dress it up! Watch it grow! Play 28 minigames while you listen!</p>
 
 <h2 align="center"><a href="https://github.com/WallemB2003/Taskbop-Releases/releases/latest">⬇️ Download Taskbop for Windows</a></h2>
 
@@ -34,7 +34,9 @@ Every pet starts as an egg and grows up on music: baby, kid, moody teen, grown-u
 
 The newest are **Whimsy** the unicorn, **Sprinkles** the pig, **Purl** the sheep and **Ember** the fox.
 
-<img src="images/new-friends.gif" alt="A unicorn rides a carousel pole, a pig hula-hoops with a donut, a sheep unravels into a ball of yarn and a fox toasts a marshmallow on its tail" width="100%" />
+<img src="images/little-worlds.gif" alt="All eighteen pets in their own little worlds, each doing its signature dance and a funny habit: Lottie under the sea, Toastie in a bakery, Dazzle at the disco, Pip hanging upside down in a cave, Whimsy on a rocking horse and more" width="100%" />
+
+And this is how they grow up:
 
 <img src="images/all-the-pets.png" alt="All eighteen pets at every age, from egg to college" width="100%" />
 
@@ -90,21 +92,31 @@ Fireworks at New Year's, a hatching egg at Easter, and cake on your birthday. Ho
 
 <img src="images/celebrations.gif" alt="Pets celebrating New Year's, a birthday, Valentine's and Easter, reading a postcard, and studying at a tiny desk" width="100%" />
 
-## 📚 Study buddy and music diary
+## 📚 Study buddy
 
-Set a timer, and your pet puts on its glasses and works next to you. When time's up, there's a tiny party.
+Set a timer, and your pet puts on its glasses, pulls up a tiny desk and works next to you. When time's up, there's a tiny party, and a few coins.
 
-And every Sunday it writes a page about your week in music: your top songs, your favorite artists, and what it really thinks of them.
+<img src="images/study-buddy.gif" alt="Ember the fox studies at a tiny desk next to a countdown, and celebrates with confetti when the timer reaches zero" width="100%" />
 
-## 🎮 24 minigames
+## 📔 Music diary
 
-Ten for everyone, plus 14 that each belong to one pet. Dodge app icons, serve sushi, bop dust bunnies, hop up the clouds.
+Every Sunday your pet writes a page about your week in music: your top songs, your favorite artists, and what it really thinks of them.
+
+<img src="images/music-diary.gif" alt="Ember writes a diary page: You played Rain on the Roof 8 times. I'm not worried. Okay, a little. Next to it are the top songs and a chart of the week" width="100%" />
+
+## 🎮 28 minigames
+
+Ten for everyone, plus one that belongs to each pet. Dodge app icons, serve sushi, bop dust bunnies, hop up the clouds.
 
 <img src="images/minigames.gif" alt="Four of the minigames: Taskbar Dash, Sushi Rush, Dust Bunny Bop and Cloud Hop" width="100%" />
 
 Or get some fresh air: hit home runs, sink baskets and take penalties in front of a very small crowd.
 
 <img src="images/sports.gif" alt="Three sports minigames: baseball in Homer Hop, basketball in Super Swish and soccer in Penalty Party" width="100%" />
+
+The newest four: grow a rainbow from cloud to cloud, toss candies onto a spinning donut, count sheep, and lead a trail of fireflies past the owl.
+
+<img src="images/new-minigames.gif" alt="Four minigames: Cloud to Cloud, Donut Spin, Counting Sheep and Firefly Trail" width="100%" />
 
 ## 🛁 Bath time
 
